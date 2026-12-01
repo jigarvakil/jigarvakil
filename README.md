@@ -31,9 +31,6 @@
 
 <a href="mailto:jigarvakil.dev@gmail.com"><img src="profile/cards/btn-email.svg" width="13.4%" alt="Email" /></a>
 <a href="https://www.linkedin.com/in/jigarvakildev"><img src="profile/cards/btn-linkedin.svg" width="13.4%" alt="LinkedIn" /></a>
-<a href="https://leetcode.com/u/jigarvakil/"><img src="profile/cards/btn-leetcode.svg" width="13.4%" alt="LeetCode" /></a>
-<a href="https://www.codechef.com/users/jigarvakil"><img src="profile/cards/btn-codechef.svg" width="13.4%" alt="CodeChef" /></a>
-<a href="https://www.geeksforgeeks.org/user/jigarvakil/"><img src="profile/cards/btn-gfg.svg" width="13.4%" alt="GeeksforGeeks" /></a>
 <a href="https://www.hackerrank.com/profile/jigarvakil"><img src="profile/cards/btn-hackerrank.svg" width="13.4%" alt="HackerRank" /></a>
 <a href="https://www.jigarvakil.com/"><img src="profile/cards/btn-portfolio.svg" width="13.4%" alt="Portfolio" /></a>
 

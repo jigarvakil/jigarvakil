@@ -72,12 +72,6 @@ CONFIG = {
     "cp": {
         "sample": True,
         "items": [
-            {"name": "LeetCode", "icon": "leetcode", "color": "#FF8A3D", "value": 350, "label": "problems solved",
-             "meta": "contest rating 1650", "goal": 500},
-            {"name": "CodeChef", "icon": "codechef", "color": "#FF9EB1", "value": 1520, "label": "max rating",
-             "meta": "2 star · 120 solved", "goal": 1800},
-            {"name": "GeeksforGeeks", "icon": "geeksforgeeks", "color": "#8FD694", "value": 220,
-             "label": "problems solved", "meta": "coding score 640", "goal": 300},
             {"name": "HackerRank", "icon": "hackerrank", "color": "#FFD45C", "value": 5,
              "label": "star problem solving", "meta": "6 badges · 3 certificates", "goal": 6},
         ],
@@ -96,8 +90,7 @@ CONFIG = {
          "desc": "Student and educator panels for Renaissance Freckle. Assessment load time cut from 3.2s to 1.1s.",
          "lang": "JavaScript", "tech": ["react", "nextdotjs", "reacthookform", "jest"]},
     ],
-    "links": [("Email", "gmail"), ("LinkedIn", "briefcase"), ("LeetCode", "leetcode"), ("CodeChef", "codechef"),
-              ("GfG", "geeksforgeeks"), ("HackerRank", "hackerrank"), ("Portfolio", "globe")],
+    "links": [("Email", "gmail"), ("LinkedIn", "briefcase"), ("HackerRank", "hackerrank"), ("Portfolio", "globe")],
     "footer": "Thanks for stopping by — let's build something that scales.",
 }
 
@@ -1384,9 +1377,12 @@ def card_cp(D):
     H = 340
     c = Card("competitive", FULL_W, H, "Competitive programming")
     b = c.body
-    b.append(card_title(c, "Competitive Programming", "problem solving across four platforms"))
+    n = len(cfg["items"])
+    words = {1: "one platform", 2: "two platforms", 3: "three platforms", 4: "four platforms"}
+    b.append(card_title(c, "Competitive Programming", f"problem solving across {words.get(n, f'{n} platforms')}"))
     b.append(c.sample_tag(cfg["sample"]))
-    w, h, gap = 290, 206, (1200 - 4 * 290) / 3
+    gap, h = 40 / 3, 206
+    w = (1200 - gap * (n - 1)) / n
     c.defs.append('<linearGradient id="shine" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/>'
                   '<stop offset=".5" stop-color="#fff" stop-opacity=".45"/><stop offset="1" stop-color="#fff" '
                   'stop-opacity="0"/></linearGradient>')
